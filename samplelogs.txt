@@ -1,0 +1,18 @@
+Sample Input
+2025-01-01 10:00:01 INFO User login successful
+2025-01-01 10:00:02 INFO User login successful
+2025-01-01 10:00:05 INFO Payment processed successfully
+2025-01-01 10:00:07 INFO User logout successful
+2025-01-01 10:01:11 Connection reset by peer id=98342 unexpected
+2025-01-01 10:01:12 Memory corruption detected segment=0xFF23
+2025-01-01 10:01:13 INFO User login successful
+ 
+ 
+Sample Output
+ANOMALY SUMMARY
+----------------
+Total anomalies: 2
+ 
+Top anomalous lines:
+- (score=3.9821) Connection reset by peer id=98342 unexpected
+- (score=4.7210) Memory corruption detected segment=0xFF23
